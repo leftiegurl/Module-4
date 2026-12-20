@@ -33,5 +33,4 @@ obj.mech(r)
 ## Result
 Thus the program executed successfully.
 
-## Result
-Thus the program executed successfully.
+
